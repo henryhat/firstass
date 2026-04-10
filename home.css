@@ -1,0 +1,113 @@
+/* HOME.HTML */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8f1ff;
+    padding: 0;
+    margin: 0;
+    margin-left: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img{
+   width: 150px;
+    height: 70px;
+    display: flex;
+    margin: 0 auto;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+header h1 {
+  color: green;
+  margin: 0;
+}
+header p {
+    text-align: center;
+    color: #555;
+}
+.balance h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+.balance h3 {
+font-size: 20px;
+margin-bottom: 20px;
+text-align: center;
+}
+.house {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+.house div {
+    background-color: white;
+    padding: 10px 30px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px ;
+}
+.transactions {
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.transactions ul {
+  list-style: none;
+}
+
+.transactions li {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 5px solid green; /* Income by default */
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Delete button */
+.transactions button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 2px 6px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+/* Add Transaction Form */
+.add-transaction {
+  width: 100%;
+  max-width: 400px;
+}
+
+.add-transaction form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-transaction input, .add-transaction button {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.add-transaction button {
+  background-color: #1E3A8A;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.add-transaction button:hover {
+  background-color: #0F766E;
+}

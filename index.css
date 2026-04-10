@@ -1,0 +1,83 @@
+body {
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    background-color: #e8f1ff;
+}
+.you {
+    text-align: center;
+    color: #e8f1ff;
+    font-weight: bold;
+    font-size: 40px;
+}
+span{
+    color: green;
+}
+#home {
+    background-image: url("https://images.unsplash.com/photo-1579621970795-87facc2f976d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D");
+    background-size: cover;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    gap: 100px;
+}
+.left {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+.left img {
+    width: 120px;
+    height: 100px;
+    border-radius: 10px;
+}
+.right {
+    flex: 1;
+    font-weight: bold;
+}
+.right ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.right ul a {
+    text-decoration: none;
+    color: black;
+}
+.right li:hover {
+    text-decoration: underline;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.first {
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+}
+.first:hover{
+color: white;
+background-color: green;
+transform: scale(1.1);
+}
+.fill h1 {
+    color: white;
+    font-weight: bolder;
+    font-size: 40px;
+}
+.fill p {
+    color: whitesmoke;
+    font-size: 20px;
+    
+}
